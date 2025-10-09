@@ -1,0 +1,49 @@
+:root {
+  --bg: #0b1222;
+  --surface: #0f172a;
+  --text: #e5e7eb;
+  --muted: #9aa3b2;
+  --border: rgba(255,255,255,.08);
+  --accent: #4F46E5;
+
+  /* ---- global shadow tokens (auto-adapt to theme vars) ---- */
+  --shadow-soft: 0 6px 20px color-mix(in oklab, var(--text) 10%, transparent);
+  --shadow: 0 12px 32px color-mix(in oklab, var(--text) 16%, transparent);
+  --shadow-accent: 0 8px 30px color-mix(in oklab, var(--accent) 35%, transparent);
+}
+
+/* DARK */
+.theme-dark {
+  --bg: #0b1222;
+  --surface: #0f172a;
+  --text: #e5e7eb;
+  --muted: #9aa3b2;
+  --border: rgba(255,255,255,.08);
+  --accent: #4F46E5;
+}
+
+/* OCEAN */
+.theme-ocean {
+  --bg: #113747;
+  --surface: #05253a;
+  --text: #d9f3ff;
+  --muted: #9ad0e7;
+  --border: rgba(146,220,255,.14);
+  --accent: #0ea5e9;
+}
+
+/* LIGHT */
+.theme-light {
+  --bg: #f9fafb;
+  --surface: #ffffff;
+  --text: #171a23;
+  --muted: #4b5563;
+  --border: rgba(0,0,0,.08);
+  --accent: #4338CA;
+}
+
+html, body {
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
